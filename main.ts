@@ -38,8 +38,13 @@ function main(): void {
   if (!existsSync(shotsSrc) || !statSync(shotsSrc).isDirectory()) {
     throw new Error('screenshots/ is missing from the repository');
   }
-  rmSync(outDir, { recursive: true, force: true });
+  // Empty the output directory's contents instead of removing the
+  // directory itself: the grader runs as uid 65534 and cannot remove
+  // /output (that needs write permission on its parent /).
   mkdirSync(outDir, { recursive: true });
+  for (const name of readdirSync(outDir)) {
+    rmSync(join(outDir, name), { recursive: true, force: true });
+  }
   copyTreeSorted(gameSrc, join(outDir, 'game'));
   copyTreeSorted(shotsSrc, join(outDir, 'screenshots'));
   const dossier = buildDossier(outDir, {
