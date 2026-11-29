@@ -1,8 +1,8 @@
 # Tumbleworks — Physics Sandbox
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Game: Tumbleworks](https://img.shields.io/badge/Game-Tumbleworks-blue.svg)](game/index.html)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--physics--sandbox--game-ff6b35.svg)](https://make.fun)
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Humaedi95/tumbleworks/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/Humaedi95/tumbleworks/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
 
 **Tumbleworks** is an original 2D physics sandbox game: a build-it, break-it
 yard where you spawn crates, planks, wheels, balls, balloons, rockets and
@@ -47,4 +47,4 @@ cd game && python3 -m http.server 8080
 - `main.ts` — entry program: copies `game/` + `screenshots/` to `/output` and writes `dossier.json`
 - `screenshots/` — real renders of the game running in a browser
 
-Built for the make.fun bounty **best-physics-sandbox-game-20261129-0300** by A HUMAEDI, 2026. MIT licensed.
+Built for the [make.fun](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300) bounty **best-physics-sandbox-game-20261129-0300** by A HUMAEDI, 2026. MIT licensed.
